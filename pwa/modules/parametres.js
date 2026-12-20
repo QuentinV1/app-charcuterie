@@ -223,6 +223,7 @@ const AUTRES_APPLICATIONS = [
   { id: 'cave-a-vin', nom: 'Cave à vin', desc: 'Stock de bouteilles, apogée & dégustations', url: 'https://quentinv1.github.io/cave-a-vin/' },
   { id: 'checklist-valise', nom: 'Checklist Valise', desc: 'Bagages, calculateur de poids & règles IATA', url: 'https://quentinv1.github.io/checklist-valise/' },
   { id: 'livre-recettes', nom: 'Livre de recettes', desc: 'Recettes, planning semaine & liste de courses', url: 'https://quentinv1.github.io/livre-recettes/' },
+  { id: 'suivi-animaux', nom: 'Suivi Animaux', desc: 'Carnet santé, alimentation, rappels & fiche de garde', url: 'https://quentinv1.github.io/suivi-animaux/' },
   { id: 'suivi-chasse', nom: 'Suivi Chasse', desc: 'Carnet de sorties, carte & album trophées', url: 'https://quentinv1.github.io/suivi-chasse/' },
   { id: 'travaux-maison', nom: 'Travaux Maison', desc: 'Plan 2D/3D, courses, tâches & entretien', url: 'https://quentinv1.github.io/travaux-maison/' },
 ];
